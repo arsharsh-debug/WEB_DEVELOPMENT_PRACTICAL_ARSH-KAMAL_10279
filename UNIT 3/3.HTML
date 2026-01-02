@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Functions and Scope</title>
+</head>
+<body>
+  <h2>User-Defined Functions & Variable Scope</h2>
+  <script>
+   
+    function add(x, y) {
+      return x + y;
+    }
+
+    
+    function showScope() {
+      if (true) {
+        var a = "I am var";    
+        let b = "I am let";    
+        const c = "I am const"; 
+
+        document.write("Inside block:<br>");
+        document.write(a + "<br>");
+        document.write(b + "<br>");
+        document.write(c + "<br>");
+      }
+
+      document.write("<br>Outside block:<br>");
+      document.write(a + "<br>");
+      
+    }
+
+   
+    let result = add(10, 5);
+    document.write("Sum using user-defined function: " + result + "<br><br>");
+
+    showScope();
+  </script>
+</body>
+</html>
